@@ -1,0 +1,39 @@
+@font-face {
+  font-family: font1; /* set name */
+  src: url(/Font/DS-DIGIT.TTF); /* url of the font */
+}
+
+body {
+    margin: 0;
+    background-color: #061E29;
+    //font-family: "Michroma", sans-serif;
+    width:auto;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    color: #F3F4F4;
+}
+.number {
+    font-family: font1;
+    background-color: black;
+    color: red;
+    padding-top: 4px;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    margin-top: 0px;
+    font-size: 40px;
+    }
+    
+.btn-n {
+    font-family: font1;
+    font-size: 20px;
+    margin-left: 2px;
+    margin-right: 2px;
+    color: whitesmoke;
+    background-color: #061E29;
+    border: 1px solid whitesmoke;
+    border-radius: 4px;
+}
